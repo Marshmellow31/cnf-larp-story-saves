@@ -13,4 +13,6 @@ Eight Xbox Series story saves from a CNF-Larp v1.2.3 installation.
 | SARC0006 | Moses | 32.67% |
 | SARC0015 | (Autosave) Coffee Break | 35.64% |
 
-The ZIP preserves the save-provider directory structure and all three files for each slot. Close CNF-Larp and back up your existing saves before importing any slots. Extract from the title’s data directory to merge the included `saves/` tree. Copy only the slots you intend to restore.
+For a second laptop, read [the setup guide](SETUP.md) or download the [complete handoff ZIP](https://github.com/Marshmellow31/cnf-larp-story-saves/raw/main/cnf-larp-laptop-handoff.zip). For saves only, download the [story save ZIP](https://github.com/Marshmellow31/cnf-larp-story-saves/raw/main/cnf-larp-story-saves.zip).
+
+The story save ZIP preserves the save-provider directory structure and all three files for each slot. Close CNF-Larp and back up your existing saves before importing any slots. Extract from the title’s data directory to merge the included `saves/` tree. Copy only the slots you intend to restore.
