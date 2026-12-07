@@ -18,7 +18,7 @@ The second laptop already has the 208 GB game folder. It still needs the CNF-Lar
 - [Windows NVIDIA FULL ZIP](https://github.com/larpcity/larp/releases/download/v1.2.3/larp-v1.2.3-windows-FULL.zip)
 - [Other GPU builds](https://github.com/larpcity/larp/releases)
 - [Public save repository](https://github.com/Marshmellow31/cnf-larp-story-saves)
-- [Public save ZIP](https://github.com/Marshmellow31/cnf-larp-story-saves/raw/main/cnf-larp-story-saves.zip)
+- [Public save ZIP](https://github.com/Marshmellow31/cnf-larp-story-saves/raw/main/harshil/cnf-larp-story-saves.zip)
 
 Windows/NVIDIA full ZIP SHA-256
 
