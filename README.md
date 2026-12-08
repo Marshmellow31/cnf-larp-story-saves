@@ -1,6 +1,6 @@
 # CNF-Larp saves, settings, and benchmarks
 
-- [Harshil](harshil/) contains the [laptop handoff ZIP](harshil/cnf-larp-laptop-handoff.zip), [story saves ZIP](harshil/cnf-larp-story-saves.zip), and [detailed setup guide](harshil/SETUP.md). The autosave is 35.64% through Coffee Break. The furthest manual save is 32.67% through Moses.
+- [Harshil](harshil/) contains the [laptop handoff ZIP](harshil/cnf-larp-laptop-handoff.zip), [story saves ZIP](harshil/cnf-larp-story-saves.zip), and [detailed setup guide](harshil/SETUP.md). The standalone story saves ZIP contains the December 9, 2026 snapshot with 10 story save slots.
 - [Meet](meet/) contains the [Series S capture notes](meet/README.md), [settings](meet/settings/), and [performance log](meet/performance.log).
 
 ## Install on another laptop
@@ -8,7 +8,7 @@
 1. Locate the existing game folder containing `game_scarlett_master.exe`. If the 208 GB game is already there, keep it in place.
 2. Check the laptop's GPU. For Windows/NVIDIA, download and extract the [CNF-Larp v1.2.3 full runtime](https://github.com/larpcity/larp/releases/tag/v1.2.3) into a separate folder. For another GPU, check the release notes for the matching build.
 3. Run `configure.cmd` from the extracted runtime and give it the folder from step 1. It writes the computer's own `game-dir.txt`.
-4. With Larp closed, back up any settings and saves you intend to replace. To use Harshil's profile, extract the handoff ZIP and copy the contents of `settings-overlay` into the Larp root. Copy the contents of `latest-saves-overlay` for the latest saves, or extract the separate story saves ZIP into `Larp/data/7952987A`.
+4. With Larp closed, back up any settings and saves you intend to replace. To use Harshil's profile, extract the handoff ZIP and copy the contents of `settings-overlay` into the Larp root. For the December 9 saves, extract the standalone story saves ZIP into `Larp/data/7952987A`. The `latest-saves-overlay` inside the handoff ZIP contains the December 7 snapshot.
 5. Launch `series-s.cmd`, let the pipeline preparation finish, and check Load Game to verify the slots. Create a desktop shortcut to that CMD file if wanted. Use the default Microsoft Defender settings.
 
 The detailed guide includes the archive checksum, folder layout, NVIDIA profile guidance, and a copyable Codex prompt. [Harshil's setup guide](harshil/SETUP.md)

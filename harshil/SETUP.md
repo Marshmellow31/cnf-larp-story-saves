@@ -11,7 +11,7 @@ The second laptop already has the 208 GB game folder. It still needs the CNF-Lar
 1. Check the laptop GPU. On Windows with a supported NVIDIA GPU, extract the **v1.2.3 Windows FULL ZIP** to its own directory, such as `C:\Games\CNF-Larp`. On AMD, pick the appropriate AMD full build from the release list and use FSR in place of DLSS if applicable. The original configuration was tested on an RTX 4060 Laptop GPU.
 2. In the extracted Larp folder, run `configure.cmd`. Enter the folder that directly contains the existing `game_scarlett_master.exe`. This writes the second laptop’s own `game-dir.txt`. Keep the existing 208 GB game folder in place.
 3. With Larp closed, copy the **contents** of `settings-overlay` from the handoff ZIP into the extracted Larp root. The root is the folder containing `series-s.cmd`. Back up any files the overlay would replace.
-4. Import exactly one save snapshot. To use the saves in the handoff ZIP, copy the **contents** of `latest-saves-overlay` into the Larp root. For GitHub alone, extract the repository’s `cnf-larp-story-saves.zip` into `Larp\data\7952987A`, so the resulting path is `Larp\data\7952987A\saves`. If the destination already has saves, back them up and check for slot conflicts or a differing save-provider folder before importing. The two snapshots contain the same eight slot IDs.
+4. Import exactly one save snapshot. To use the saves in the handoff ZIP, copy the **contents** of `latest-saves-overlay` into the Larp root. For GitHub alone, extract the repository’s `cnf-larp-story-saves.zip` into `Larp\data\7952987A`, so the `saves` and `storage` folders are both under `Larp\data\7952987A`. If the destination already has saves, back them up and check for slot conflicts or a differing save-provider folder before importing. The standalone ZIP contains the December 9 snapshot with 10 story save slots.
 5. Start `series-s.cmd` and allow the first shader and pipeline preparation to finish. Create a desktop shortcut to that CMD file on the second laptop. Check the startup log under `Larp\logs` and check the imported slots in the game’s Load Game menu.
 
 - [Official v1.2.3 release](https://github.com/larpcity/larp/releases/tag/v1.2.3)
@@ -29,7 +29,7 @@ Windows/NVIDIA full ZIP SHA-256
 - The original laptop runs v1.2.3 in **Series S**, at **1920×1080**, **DLSS Balanced**, **Frame Generation off**, and **borderless**. During play, the menu cycled through several DLSS modes and saved Balanced last.
 - The launcher sets the **60 FPS cap** and **automatic streaming budget**. The game’s own saved XML still reports a desired FPS of 30. The launcher's 60 FPS setting is the effective cap. Worker count is automatic. The last log showed **4 workers** on the original laptop.
 - The ZIP contains exact copies of the current Larp INIs, the game’s settings XML, the saved game settings profile, and the current launcher scripts under `reference`. The full release supplies the launchers and runtime DLLs.
-- Both downloads include the **35.64% Coffee Break autosave** saved at 9:24 p.m. IST on Dec 7, 2026. The furthest manual save is **Moses at 32.67%**.
+- The December 7 laptop handoff ZIP includes the **35.64% Coffee Break autosave** saved at 9:24 p.m. IST on Dec 7, 2026. The furthest manual save is **Moses at 32.67%**.
 
 ## NVIDIA shader-heap command
 
